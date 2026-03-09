@@ -1,0 +1,182 @@
+{
+  "regions": {
+    "north": {
+      "name": "Northern India",
+      "states": ["Delhi", "Punjab", "Haryana", "Himachal Pradesh", "Uttarakhand", "Uttar Pradesh"],
+      "major_cities": ["Delhi", "Chandigarh", "Lucknow", "Kanpur", "Agra"],
+      "disaster_prone_areas": {
+        "floods": ["Punjab", "Haryana", "Uttar Pradesh"],
+        "earthquakes": ["Himachal Pradesh", "Uttarakhand", "Delhi"],
+        "droughts": ["Haryana", "Punjab"]
+      },
+      "coordinates": {
+        "north": 32.0,
+        "south": 24.0,
+        "east": 81.0,
+        "west": 74.0
+      }
+    },
+    "south": {
+      "name": "Southern India",
+      "states": ["Karnataka", "Tamil Nadu", "Andhra Pradesh", "Telangana", "Kerala"],
+      "major_cities": ["Bangalore", "Chennai", "Hyderabad", "Kochi", "Coimbatore"],
+      "disaster_prone_areas": {
+        "cyclones": ["Tamil Nadu", "Andhra Pradesh"],
+        "floods": ["Kerala", "Karnataka", "Tamil Nadu"],
+        "droughts": ["Karnataka", "Andhra Pradesh", "Telangana"]
+      },
+      "coordinates": {
+        "north": 16.0,
+        "south": 8.0,
+        "east": 81.0,
+        "west": 74.0
+      }
+    },
+    "west": {
+      "name": "Western India",
+      "states": ["Maharashtra", "Gujarat", "Rajasthan", "Goa"],
+      "major_cities": ["Mumbai", "Pune", "Ahmedabad", "Surat", "Jaipur"],
+      "disaster_prone_areas": {
+        "cyclones": ["Gujarat", "Maharashtra"],
+        "floods": ["Maharashtra", "Gujarat"],
+        "droughts": ["Rajasthan", "Maharashtra"],
+        "earthquakes": ["Gujarat", "Rajasthan"]
+      },
+      "coordinates": {
+        "north": 28.0,
+        "south": 15.0,
+        "east": 78.0,
+        "west": 68.0
+      }
+    },
+    "east": {
+      "name": "Eastern India",
+      "states": ["West Bengal", "Odisha", "Jharkhand", "Bihar"],
+      "major_cities": ["Kolkata", "Bhubaneswar", "Ranchi", "Patna"],
+      "disaster_prone_areas": {
+        "cyclones": ["West Bengal", "Odisha"],
+        "floods": ["West Bengal", "Bihar", "Odisha"],
+        "droughts": ["Jharkhand", "Bihar"]
+      },
+      "coordinates": {
+        "north": 27.0,
+        "south": 17.0,
+        "east": 89.0,
+        "west": 82.0
+      }
+    },
+    "central": {
+      "name": "Central India",
+      "states": ["Madhya Pradesh", "Chhattisgarh"],
+      "major_cities": ["Bhopal", "Indore", "Raipur", "Jabalpur"],
+      "disaster_prone_areas": {
+        "floods": ["Madhya Pradesh", "Chhattisgarh"],
+        "droughts": ["Madhya Pradesh", "Chhattisgarh"]
+      },
+      "coordinates": {
+        "north": 26.0,
+        "south": 17.0,
+        "east": 84.0,
+        "west": 74.0
+      }
+    },
+    "northeast": {
+      "name": "Northeastern India",
+      "states": ["Assam", "Meghalaya", "Tripura", "Mizoram", "Manipur", "Nagaland", "Arunachal Pradesh", "Sikkim"],
+      "major_cities": ["Guwahati", "Shillong", "Agartala", "Aizawl", "Imphal"],
+      "disaster_prone_areas": {
+        "floods": ["Assam", "Meghalaya", "Tripura"],
+        "earthquakes": ["Assam", "Arunachal Pradesh", "Sikkim"],
+        "landslides": ["Meghalaya", "Arunachal Pradesh", "Sikkim"]
+      },
+      "coordinates": {
+        "north": 29.0,
+        "south": 21.0,
+        "east": 97.0,
+        "west": 88.0
+      }
+    }
+  },
+  "risk_zones": {
+    "very_high": {
+      "description": "Areas with frequent disasters and high population density",
+      "regions": ["Coastal Odisha", "Coastal Andhra Pradesh", "Mumbai Metropolitan", "Kolkata Metropolitan"],
+      "alert_threshold": 0.8,
+      "response_time_minutes": 15
+    },
+    "high": {
+      "description": "Areas prone to seasonal disasters",
+      "regions": ["Punjab Plains", "Kerala Coast", "Gujarat Coast", "Assam Valley"],
+      "alert_threshold": 0.7,
+      "response_time_minutes": 30
+    },
+    "moderate": {
+      "description": "Areas with occasional disaster risk",
+      "regions": ["Central Maharashtra", "Karnataka Plateau", "Rajasthan Desert"],
+      "alert_threshold": 0.6,
+      "response_time_minutes": 60
+    },
+    "low": {
+      "description": "Areas with minimal disaster risk",
+      "regions": ["Central Madhya Pradesh", "Interior Tamil Nadu"],
+      "alert_threshold": 0.5,
+      "response_time_minutes": 120
+    }
+  },
+  "population_density": {
+    "very_high": {
+      "threshold_per_sq_km": 1000,
+      "cities": ["Mumbai", "Delhi", "Kolkata", "Chennai", "Bangalore"]
+    },
+    "high": {
+      "threshold_per_sq_km": 500,
+      "cities": ["Pune", "Hyderabad", "Ahmedabad", "Surat", "Jaipur"]
+    },
+    "moderate": {
+      "threshold_per_sq_km": 200,
+      "cities": ["Lucknow", "Kanpur", "Nagpur", "Indore", "Bhopal"]
+    },
+    "low": {
+      "threshold_per_sq_km": 100,
+      "cities": ["Ranchi", "Shillong", "Gangtok", "Aizawl"]
+    }
+  },
+  "healthcare_infrastructure": {
+    "tier_1": {
+      "description": "Major medical hubs with advanced facilities",
+      "cities": ["Mumbai", "Delhi", "Chennai", "Bangalore", "Kolkata", "Hyderabad"],
+      "avg_hospitals_per_100k": 15,
+      "avg_beds_per_1000": 2.5
+    },
+    "tier_2": {
+      "description": "Regional medical centers",
+      "cities": ["Pune", "Ahmedabad", "Jaipur", "Lucknow", "Bhubaneswar", "Kochi"],
+      "avg_hospitals_per_100k": 10,
+      "avg_beds_per_1000": 1.8
+    },
+    "tier_3": {
+      "description": "District-level healthcare",
+      "cities": ["Indore", "Nagpur", "Coimbatore", "Patna", "Ranchi"],
+      "avg_hospitals_per_100k": 6,
+      "avg_beds_per_1000": 1.2
+    },
+    "rural": {
+      "description": "Rural and remote areas",
+      "avg_hospitals_per_100k": 2,
+      "avg_beds_per_1000": 0.5,
+      "primary_health_centers": true
+    }
+  },
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-03-09",
+    "data_sources": [
+      "Census of India 2021",
+      "National Disaster Management Authority",
+      "Ministry of Health and Family Welfare",
+      "India Meteorological Department"
+    ],
+    "coordinate_system": "WGS84",
+    "update_frequency": "quarterly"
+  }
+}

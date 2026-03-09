@@ -1,0 +1,316 @@
+{
+  "hospitals": [
+    {
+      "hospital_id": "AIIMS-DEL-001",
+      "name": "All India Institute of Medical Sciences",
+      "location": {
+        "city": "Delhi",
+        "state": "Delhi",
+        "coordinates": {
+          "latitude": 28.5672,
+          "longitude": 77.2100
+        },
+        "pincode": "110029"
+      },
+      "capacity": {
+        "total_beds": 2478,
+        "icu_beds": 200,
+        "emergency_beds": 150,
+        "blood_bank_units": 500
+      },
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Critical Care",
+        "Blood Bank",
+        "Disaster Medicine"
+      ],
+      "contact": {
+        "phone": "+91-11-26588500",
+        "emergency": "+91-11-26588700",
+        "email": "director@aiims.edu"
+      },
+      "disaster_readiness": {
+        "level": "tier_1",
+        "surge_capacity": 500,
+        "response_time_minutes": 10,
+        "backup_power": true,
+        "water_storage_days": 7
+      }
+    },
+    {
+      "hospital_id": "KGMU-LKO-001",
+      "name": "King George's Medical University",
+      "location": {
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 26.8467,
+          "longitude": 80.9462
+        },
+        "pincode": "226003"
+      },
+      "capacity": {
+        "total_beds": 1800,
+        "icu_beds": 120,
+        "emergency_beds": 100,
+        "blood_bank_units": 300
+      },
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Critical Care",
+        "Blood Bank"
+      ],
+      "contact": {
+        "phone": "+91-522-2258800",
+        "emergency": "+91-522-2258900",
+        "email": "vc@kgmcindia.edu"
+      },
+      "disaster_readiness": {
+        "level": "tier_1",
+        "surge_capacity": 300,
+        "response_time_minutes": 15,
+        "backup_power": true,
+        "water_storage_days": 5
+      }
+    },
+    {
+      "hospital_id": "SGPGI-LKO-001",
+      "name": "Sanjay Gandhi Postgraduate Institute",
+      "location": {
+        "city": "Lucknow",
+        "state": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 26.8512,
+          "longitude": 80.9462
+        },
+        "pincode": "226014"
+      },
+      "capacity": {
+        "total_beds": 1200,
+        "icu_beds": 80,
+        "emergency_beds": 60,
+        "blood_bank_units": 200
+      },
+      "specialties": [
+        "Critical Care",
+        "Trauma Surgery",
+        "Blood Bank",
+        "Emergency Medicine"
+      ],
+      "contact": {
+        "phone": "+91-522-2668700",
+        "emergency": "+91-522-2668800",
+        "email": "director@sgpgi.ac.in"
+      },
+      "disaster_readiness": {
+        "level": "tier_1",
+        "surge_capacity": 200,
+        "response_time_minutes": 20,
+        "backup_power": true,
+        "water_storage_days": 3
+      }
+    },
+    {
+      "hospital_id": "CMC-VEL-001",
+      "name": "Christian Medical College",
+      "location": {
+        "city": "Vellore",
+        "state": "Tamil Nadu",
+        "coordinates": {
+          "latitude": 12.9249,
+          "longitude": 79.1353
+        },
+        "pincode": "632004"
+      },
+      "capacity": {
+        "total_beds": 2400,
+        "icu_beds": 180,
+        "emergency_beds": 120,
+        "blood_bank_units": 400
+      },
+      "specialties": [
+        "Emergency Medicine",
+        "Trauma Surgery",
+        "Critical Care",
+        "Blood Bank",
+        "Disaster Medicine"
+      ],
+      "contact": {
+        "phone": "+91-416-228-2020",
+        "emergency": "+91-416-228-2100",
+        "email": "director@cmcvellore.ac.in"
+      },
+      "disaster_readiness": {
+        "level": "tier_1",
+        "surge_capacity": 400,
+        "response_time_minutes": 12,
+        "backup_power": true,
+        "water_storage_days": 7
+      }
+    },
+    {
+      "hospital_id": "NIMHANS-BLR-001",
+      "name": "National Institute of Mental Health and Neurosciences",
+      "location": {
+        "city": "Bangalore",
+        "state": "Karnataka",
+        "coordinates": {
+          "latitude": 12.9431,
+          "longitude": 77.5955
+        },
+        "pincode": "560029"
+      },
+      "capacity": {
+        "total_beds": 800,
+        "icu_beds": 60,
+        "emergency_beds": 40,
+        "blood_bank_units": 150
+      },
+      "specialties": [
+        "Emergency Medicine",
+        "Critical Care",
+        "Blood Bank",
+        "Neurosurgery"
+      ],
+      "contact": {
+        "phone": "+91-80-2699-5000",
+        "emergency": "+91-80-2699-5100",
+        "email": "director@nimhans.ac.in"
+      },
+      "disaster_readiness": {
+        "level": "tier_2",
+        "surge_capacity": 150,
+        "response_time_minutes": 25,
+        "backup_power": true,
+        "water_storage_days": 3
+      }
+    }
+  ],
+  "blood_banks": [
+    {
+      "blood_bank_id": "IRCS-DEL-001",
+      "name": "Indian Red Cross Society Blood Bank",
+      "location": {
+        "city": "Delhi",
+        "state": "Delhi",
+        "coordinates": {
+          "latitude": 28.6139,
+          "longitude": 77.2090
+        },
+        "pincode": "110001"
+      },
+      "capacity": {
+        "storage_units": 2000,
+        "daily_collection_capacity": 200,
+        "processing_capacity": 150
+      },
+      "blood_types": {
+        "A_positive": 500,
+        "A_negative": 50,
+        "B_positive": 400,
+        "B_negative": 40,
+        "AB_positive": 200,
+        "AB_negative": 20,
+        "O_positive": 600,
+        "O_negative": 60
+      },
+      "contact": {
+        "phone": "+91-11-2331-6644",
+        "emergency": "+91-11-2331-6700",
+        "email": "bloodbank@indianredcross.org"
+      },
+      "disaster_readiness": {
+        "emergency_reserve_units": 500,
+        "mobile_collection_vans": 5,
+        "response_time_minutes": 30
+      }
+    },
+    {
+      "blood_bank_id": "ROTARY-MUM-001",
+      "name": "Rotary Blood Bank",
+      "location": {
+        "city": "Mumbai",
+        "state": "Maharashtra",
+        "coordinates": {
+          "latitude": 19.0760,
+          "longitude": 72.8777
+        },
+        "pincode": "400013"
+      },
+      "capacity": {
+        "storage_units": 1500,
+        "daily_collection_capacity": 150,
+        "processing_capacity": 120
+      },
+      "blood_types": {
+        "A_positive": 400,
+        "A_negative": 40,
+        "B_positive": 350,
+        "B_negative": 35,
+        "AB_positive": 150,
+        "AB_negative": 15,
+        "O_positive": 450,
+        "O_negative": 45
+      },
+      "contact": {
+        "phone": "+91-22-2444-1000",
+        "emergency": "+91-22-2444-1100",
+        "email": "bloodbank@rotarybombay.org"
+      },
+      "disaster_readiness": {
+        "emergency_reserve_units": 300,
+        "mobile_collection_vans": 3,
+        "response_time_minutes": 45
+      }
+    }
+  ],
+  "emergency_services": [
+    {
+      "service_id": "NDRF-001",
+      "name": "National Disaster Response Force",
+      "type": "disaster_response",
+      "coverage_regions": ["north", "central"],
+      "headquarters": {
+        "city": "Ghaziabad",
+        "state": "Uttar Pradesh",
+        "coordinates": {
+          "latitude": 28.6692,
+          "longitude": 77.4538
+        }
+      },
+      "resources": {
+        "personnel": 500,
+        "vehicles": 50,
+        "boats": 20,
+        "helicopters": 5
+      },
+      "contact": {
+        "phone": "+91-120-2764-100",
+        "emergency": "108",
+        "email": "ndrf@gov.in"
+      },
+      "response_capabilities": [
+        "flood_rescue",
+        "earthquake_response",
+        "medical_evacuation",
+        "search_and_rescue"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "1.0",
+    "last_updated": "2026-03-09",
+    "total_hospitals": 5,
+    "total_blood_banks": 2,
+    "total_emergency_services": 1,
+    "data_sources": [
+      "Ministry of Health and Family Welfare",
+      "National Blood Transfusion Council",
+      "National Disaster Management Authority"
+    ],
+    "update_frequency": "monthly",
+    "verification_status": "verified"
+  }
+}
